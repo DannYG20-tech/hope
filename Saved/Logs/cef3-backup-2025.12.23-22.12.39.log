@@ -1,0 +1,50 @@
+[24532:24536:1223/212448.755:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[24532:24536:1223/212448.973:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[18424:9016:1223/212453.931:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-644B0420E50D88468A89BCB73A3CD9D3 will be ignored
+[24532:17444:1223/212454.520:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,9]
+[24532:24536:1223/212454.628:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[24532:24536:1223/212454.628:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[24532:24536:1223/212454.628:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[24532:24536:1223/212454.628:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[24532:17444:1223/212454.632:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[24532:17444:1223/212518.065:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[24532:24536:1223/212612.799:ERROR:device_event_log_impl.cc(196)] [21:26:12.796] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[24532:17444:1223/212616.932:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[24056:21976:1223/212702.637:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[24056:21976:1223/212702.637:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[24532:17444:1223/212707.879:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[24532:20040:1223/212734.268:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[17644:19984:1223/212734.284:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[24532:17444:1223/212744.398:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[24532:17444:1223/212930.637:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[24532:17444:1223/213018.239:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[24532:17444:1223/213112.168:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[17644:7672:1223/213219.346:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[17644:7672:1223/213219.399:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[7832:17312:1223/213249.335:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame E-7EDA813DAB1D75D4D86B4D2056F82C54 will be ignored
+[17644:7672:1223/213327.836:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[17644:7672:1223/213328.078:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[17644:7672:1223/213338.613:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[17644:7672:1223/213944.604:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[17644:7672:1223/213944.699:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[17644:7672:1223/214003.722:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[17644:7672:1223/214017.236:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[17644:7672:1223/214738.093:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[24532:1544:1223/215410.273:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[17644:11548:1223/215410.298:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[17644:7672:1223/215415.621:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[17644:7672:1223/215415.705:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[17644:7672:1223/215419.580:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[17644:7672:1223/215419.635:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[17644:7672:1223/215428.391:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[17644:7672:1223/215430.281:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[17644:7672:1223/215436.379:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[17644:7672:1223/220718.440:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[17644:7672:1223/220718.514:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[17644:7672:1223/220730.096:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[24532:17444:1223/221419.787:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[17644:7672:1223/221539.179:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[17644:7672:1223/225419.858:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[17644:7672:1223/225432.945:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[24532:17444:1223/233939.404:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[24532:24536:1224/001239.465:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
